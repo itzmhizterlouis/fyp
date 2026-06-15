@@ -1,0 +1,5 @@
+[build]
+buildCommand = "npm ci && npm run build"
+
+[deploy]
+startCommand = "npm run start -- -p $PORT -H 0.0.0.0"
